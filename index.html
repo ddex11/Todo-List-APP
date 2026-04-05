@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revolut Style Todo 2026</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>My Tasks</h1>
+      <p class="subtitle">Stay organized, achieve goals.</p>
+    </header>
+    
+    <div class="input-glass">
+      <form id="todo-form">
+        <input type="text" id="todo-input" placeholder="Add a new task..." autocomplete="off">
+        <button type="submit" id="add-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+        </button>
+      </form>
+    </div>
+
+    <ul id="todo-list" class="todo-list">
+      <!-- Tasks inject here -->
+    </ul>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
